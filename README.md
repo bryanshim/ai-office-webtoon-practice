@@ -1,0 +1,24 @@
+# AI 시대 직장 웹툰 실습 모음 (AI Office Webtoon Practice)
+
+Threads·LinkedIn에 올리는 직장 AI 웹툰과, 글마다 붙는 짧은 코딩 실습을 한곳에 모았습니다. 실습은 모두 브라우저 콘솔(F12)에 붙여 넣으면 바로 돌아갑니다.
+
+웹으로 보기: https://bryanshim.github.io/ai-office-webtoon-practice/
+
+## 목록
+
+- [AI한테 사직서 써 달랬더니](01-resignation/) - I asked AI to write my resignation
+- [AI한테 회의록 맡겼더니](02-meeting-notes/) - I let AI take the meeting notes
+- [AI로 주간 보고 쓴 신입](03-weekly-report/) - Weekly report, written by AI
+- [신입사원 4탄 - 부장님이 AI를 배웠다](04-boss-learned-ai/) - Part 4: The boss learned AI
+- [신입사원 5탄 - 검수는 누가 하나](05-who-checks/) - Part 5: Who checks the work?
+- [신입사원 6탄 - 연봉 협상](06-salary/) - Part 6: Salary talk
+- [AI한테 지난달 매출 물었더니 답이 두 개](07-revenue-ontology/) - One revenue, two answers (ontology)
+
+## 만든 사람
+
+- Threads: https://www.threads.com/@bryanaiphd_
+- 온톨로지 마인드맵 실습 도구: https://github.com/bryanshim/AItutor21-MindMap
+
+## 라이선스
+
+코드는 MIT 라이선스입니다. 웹툰 그림은 ChatGPT·Gemini로 그리고 글자를 직접 넣었습니다. 출처를 밝히면 공유해도 됩니다.
