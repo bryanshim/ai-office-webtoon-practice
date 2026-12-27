@@ -29,6 +29,7 @@ Threads·LinkedIn에 올리는 직장 AI 웹툰과, 글마다 붙는 짧은 코�
 - [Astra만 있으면 혼자 회사 차린대요](21-writer-reviewer/) - Writer + reviewer agents
 - [전략 5,806개를 받은 신입](22-strategy-overfit/) - The backtest winner, next year
 - [AI로 3D 게임 만든 신입](23-bullet-tunneling/) - Why bullets pass through walls
+- [세탁기가 나와도 빨래는 남았다](24-washing-machine/) - Rebound effect: tools raise expectations
 
 ## 만든 사람
 
