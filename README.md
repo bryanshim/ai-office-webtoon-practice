@@ -13,6 +13,18 @@ Threads·LinkedIn에 올리는 직장 AI 웹툰과, 글마다 붙는 짧은 코�
 - [신입사원 5탄 - 검수는 누가 하나](05-who-checks/) - Part 5: Who checks the work?
 - [신입사원 6탄 - 연봉 협상](06-salary/) - Part 6: Salary talk
 - [AI한테 지난달 매출 물었더니 답이 두 개](07-revenue-ontology/) - One revenue, two answers (ontology)
+- [AI로 얼굴을 바꾼 화상회의](08-deepfake-lipsync/) - Deepfake video call: find the lip-sync delay
+- [딥페이크 사칭 찾기](09-face-matching/) - Deepfake impersonation: optimal face matching
+- [AI가 하루 멈춘 회사](10-ai-outage/) - The day AI went down
+- [올해 회사에서 쓸모 있었던 AI 사용법](11-meeting-actions/) - Useful AI at work: meeting actions
+- [맥 스튜디오 사 달라는 신입](12-mac-studio-36gb/) - Will this model fit in 36GB?
+- [AI 뉴스 6개로 아침 회의를 연 신입](13-news-clustering/) - Group news by topic
+- [자기평가서를 AI로 쓴 팀](14-review-calibration/) - Calibrate reviewers
+- [창업가 단톡방의 크리스마스](15-chat-reply-latency/) - Group chat reply latency
+- [카페에 AI 직원 키오스크를 들인 날](16-speaker-split/) - Who spoke? Speaker split
+- [스레드 자동화, 이렇게 따라 하면 됩니다](17-threads-500-split/) - Split replies under 500 chars
+- [AI로 백화점 화장품 광고를 만든 날](18-subtitle-cps/) - Subtitle reading speed
+- [최저가 한우 광고를 만든 신입](19-marbling-otsu/) - Marbling ratio with Otsu
 
 ## 만든 사람
 
