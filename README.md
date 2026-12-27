@@ -27,6 +27,7 @@ Threads·LinkedIn에 올리는 직장 AI 웹툰과, 글마다 붙는 짧은 코�
 - [최저가 한우 광고를 만든 신입](19-marbling-otsu/) - Marbling ratio with Otsu
 - [하룻밤에 100배, AI 트레이딩 봇](20-bot-luck/) - 100x overnight: luck or skill?
 - [Astra만 있으면 혼자 회사 차린대요](21-writer-reviewer/) - Writer + reviewer agents
+- [전략 5,806개를 받은 신입](22-strategy-overfit/) - The backtest winner, next year
 
 ## 만든 사람
 
