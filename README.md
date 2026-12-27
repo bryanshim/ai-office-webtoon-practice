@@ -26,6 +26,7 @@ Threads·LinkedIn에 올리는 직장 AI 웹툰과, 글마다 붙는 짧은 코�
 - [AI로 백화점 화장품 광고를 만든 날](18-subtitle-cps/) - Subtitle reading speed
 - [최저가 한우 광고를 만든 신입](19-marbling-otsu/) - Marbling ratio with Otsu
 - [하룻밤에 100배, AI 트레이딩 봇](20-bot-luck/) - 100x overnight: luck or skill?
+- [Astra만 있으면 혼자 회사 차린대요](21-writer-reviewer/) - Writer + reviewer agents
 
 ## 만든 사람
 
